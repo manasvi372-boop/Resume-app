@@ -1,8 +1,8 @@
 import profileImg from "../assets/profile.jpg";
 const profileData = {
-  name: "Anubrat",
+  name: "Manasvi",
   role: "Full Stack Developer",
-  email: "anubratsinghrajsingh@gmail.com",
+  email: "manasvi372@gmail.com",
   image: profileImg,
 
   skills: ["React", "Node.js", "MongoDB"],
